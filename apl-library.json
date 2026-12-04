@@ -1,0 +1,20 @@
+{
+  "name": "dvc_s3",
+  "package": "dvc-s3",
+  "version": "1.0.0",
+  "title": "مكتبة dvc_s3 — مكتبة dvc_s3 للغة APL للغة APL",
+  "description": "مكتبة dvc_s3 للغة APL. كلمات عربية للغة APL تلف حزمة dvc_s3.",
+  "entry": "dvc_s3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dvc-s3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dvc_s3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dvc_s3"
+}
