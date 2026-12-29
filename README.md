@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة dvc_s3 للغة APL
 
 مكتبة dvc_s3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dvc_s3`.
